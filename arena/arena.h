@@ -1,5 +1,4 @@
-#define EMTK_ARENA_H
-#ifdef EMTK_ARENA_H
+#ifndef EMTK_ARENA_H
 #define EMTK_ARENA_H
 
 #include <stddef.h>
